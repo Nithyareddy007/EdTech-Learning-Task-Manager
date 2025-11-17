@@ -1,0 +1,11 @@
+/* app/globals.css - minimal styling so UI isn't raw */
+html,body { font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; background:#f7f7fb; color:#111; }
+a { color: #0b69ff; text-decoration: none; }
+input, select, button { padding: 8px; border:1px solid #ddd; border-radius:6px; }
+button { cursor: pointer; background: #0b69ff; color: white; border: none; }
+button[disabled] { opacity: 0.6; cursor: not-allowed; }
+.container { background: white; padding: 18px; border-radius: 10px; box-shadow: 0 6px 18px rgba(20,20,50,0.06); }
+h1,h2,h3 { margin: 6px 0 12px 0; }
+input[type="date"] { padding:6px; }
+label { font-size: 13px; }
+small { color: #666; }
